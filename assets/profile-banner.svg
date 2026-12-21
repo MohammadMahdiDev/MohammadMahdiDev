@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Aboumansour111 developer banner</title>
+<title id="title">MohammadMahdiHamdi developer banner</title>
 <desc id="desc">A dark navy technology banner with cyan and amber circuit paths and a flowing digital wave.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset=".55" stop-color="#0b1d32"/><stop offset="1" stop-color="#06101d"/></linearGradient>
@@ -20,7 +20,7 @@
 <path d="M0 190C170 145 280 270 470 224s260-100 430-48 200 60 300 8" fill="none" stroke="#22d3ee" stroke-opacity=".75" stroke-width="2.5"/>
 <path d="M0 215C180 170 290 286 485 245s260-83 430-39 195 52 285 10" fill="none" stroke="#f59e0b" stroke-opacity=".8" stroke-width="2"/>
 <g font-family="Inter,Segoe UI,Arial,sans-serif">
- <text x="600" y="126" text-anchor="middle" fill="#f8fafc" font-size="54" font-weight="700" letter-spacing="1">Aboumansour111</text>
+ <text x="600" y="126" text-anchor="middle" fill="#f8fafc" font-size="54" font-weight="700" letter-spacing="1">MohammadMahdiHamdi</text>
  <rect x="440" y="147" width="320" height="2" rx="1" fill="url(#line)"/>
  <text x="600" y="180" text-anchor="middle" fill="#cbd5e1" font-size="18" letter-spacing="3">MOBILE DEVELOPMENT · AUTOMATION · SYSTEMS</text>
 </g>
